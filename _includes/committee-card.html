@@ -13,7 +13,9 @@
   <img class="picture" src="{{ include.person.picture | relative_url }}" alt="picture of {{ include.person.name }}">
   <div class="details">
     <span class="name">{{ include.person.name }}</span>
-    <span class="discordtag">{{ include.person.discordtag }}</span>
+    {% if include.person.discordtag %}
+      <span class="discordtag">{{ include.person.discordtag }}</span>
+    {% endif %}
     {% if include.person.pronouns %}
       <span class="pronouns">{{ include.person.pronouns }}</span>
     {% endif %}

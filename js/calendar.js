@@ -124,10 +124,10 @@ function loadEvent(event) {
   if (event) {
     event.jsEvent.preventDefault(); // don't let the browser navigate
 
-    let title = "";
-    let date = "";
-    let location = "";
-    let description = "";
+    let title;
+    let date;
+    let location;
+    let description;
 
     let eventData = event.event;
     let eventDataExtended = eventData.extendedProps;
@@ -150,7 +150,7 @@ function loadEvent(event) {
     let endMonth = eventData.end?.getMonth();
     let startYear = eventData.start.getFullYear();
     let endYear = eventData.end?.getFullYear();
-    let startDate = "";
+    let startDate;
     let endDate = "";
     if (!eventData.end) {
       // no end date

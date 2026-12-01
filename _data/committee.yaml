@@ -1019,7 +1019,7 @@ committee-members:
   - name: Rohit Jose
     pronouns: He/Him
     discordtag: "bluka479"
-    picture: /assets/committee/mini/rohit.png
+    picture: /assets/committee/2026-27/mini/rohit.png
     roles:
       - role: First Year Rep
         academic_year: 2023/2024
@@ -1168,7 +1168,7 @@ committee-members:
   - name: Evie Wilson
     pronouns: She/Her
     discordtag: "cacti7"
-    picture: /assets/committee/mini/evie.jpeg
+    picture: /assets/committee/2026-27/mini/evie.jpeg
     roles:
       - role: First Year Rep
         academic_year: 2024/2025
@@ -1186,7 +1186,7 @@ committee-members:
         academic_year: 2026/2027
         start-date: 2026-07-01
         bio: >
-          PUBLICITY 2 BIO HERE
+          Hello there. I'm Evie, 3rd year maths and CS student. Ima be making publicity for CSS this year with Tyler (So if you dont like some publicity you can blame him). Come say hi to me on discord or in the CS building. CSS league of legends tournament 2 when?
  
   - name: Trinity
     pronouns: They/Them
@@ -1246,7 +1246,7 @@ committee-members:
   - name: Joseph Adams
     pronouns: He/Him
     discordtag: "itjoe"
-    picture: /assets/committee/mini/joe.jpg
+    picture: /assets/committee/2026-27/mini/joe.jpg
     roles:
       - role: Post-Graduate (Research) Rep
         academic_year: 2024/2025
@@ -1388,7 +1388,7 @@ committee-members:
   - name: Albert Waldron
     pronouns: He/Him
     discordtag: "albotexe"
-    picture: /assets/committee/mini/albert.jpg
+    picture: /assets/committee/2026-27/mini/albert.png
     roles:
       - role: First Year Rep
         academic_year: 2025/2026
@@ -1460,13 +1460,13 @@ committee-members:
           Hello! I'm Henry, a second year computer science student. I'm your new Secretary for the year so I'm responsible for minuting and publishing our meetings. Outside of Computer Science I enjoy cricket, astronomy, and kayaking. Feel free to message me if you have any questions.
  
   - name: Tyler King
-    picture: /assets/committee/2026-27/mini/
+    picture: /assets/committee/2026-27/mini/tyler.jpg
     roles:
       - role: Media and Communications Officer
         academic_year: 2026/2027
         start-date: 2026-07-01
         bio: >
-          PUBLICITY 1 BIO HERE
+          Hey! I'm Tyler, a second year computer science student and one of CSS' Media and Communications officers for this year! Some of my hobbies include writing, reading and playing video games.
  
   - name: George Tong
     discordtag: "geo.rget"
@@ -1508,12 +1508,12 @@ committee-members:
         academic_year: 2026/2027
         start-date: 2026-07-01
         bio: >
-          Hey all! I'm Jacob, a first year PhD student in the security and privacy group, and I'm your PGR Rep for this coming year! My main responsibilities are to represent the interests of the PGR community here in computer science, work to make socials that suit PGRs, encourage attendance to events, and represent CSS at the SRSCC. Outside of work, I enjoy gaming (mainly Overwatch), ethical hacking, football, and music. Whether you're a PGR or not, feel free to drop me a message on Discord or catch me around the CS building :)
+          Hey all! I'm Jacob, a second year PhD student in the security and privacy group, and I'm your PGR Rep for this coming year! My main responsibilities are to represent the interests of the PGR community here in computer science, work to make socials that suit PGRs, encourage attendance to events, and represent CSS at the SRSCC. Outside of work, I enjoy gaming (mainly Overwatch), ethical hacking, football, and music. Whether you're a PGR or not, feel free to drop me a message on Discord or catch me around the CS building :)
 
   - name: Day Jones
     pronouns: They/Them
     discordtag: "drjcastle10"
-    picture: /assets/committee/2026-27/mini/day1
+    picture: /assets/committee/2026-27/mini/day1.jpg
     roles:
       - role: Hackathons Officer
         academic_year: 2026/2027

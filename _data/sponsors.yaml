@@ -1,0 +1,14 @@
+title: 2026/27 sponsors
+sponsors:
+  - name: Capital One
+    tier: gold
+    logo: /assets/sponsorship/capital-one-logo.svg
+  - name: TPP
+    tier: silver
+    logo: /assets/sponsorship/tpp-logo.svg
+  - name: Deutsche Bank
+    tier: silver
+    logo: /assets/sponsorship/db-logo.jpg
+  - name: Interrupt Labs
+    tier: bronze
+    logo: /assets/sponsorship/interrupt-labs-logo.svg
