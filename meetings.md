@@ -10,7 +10,7 @@ title: Meetings
 
 {% assign months = "January,February,March,April,May,June,July,August,September,October,November,December" | split: "," %}
 
-<!-- Exporting of agenda and minutes into HTML is no longer WIP after this ddate, but we want to keep old listings marked as WIP -->
+<!-- Exporting of agenda and minutes into HTML is no longer WIP after this date, but we want to keep old listings marked as WIP -->
 {% assign html_stable_after = 20261123 %}
 
 {% assign paths = "" | split: ',' %}

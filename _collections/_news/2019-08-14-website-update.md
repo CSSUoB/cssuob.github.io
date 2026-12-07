@@ -24,7 +24,7 @@ So what's actually on this new and flashy website?
   more information about our events.
 - **[Calendar](/calendar)** - We now have a calendar page!
   We organize a lot of events, and we've recently made a lot of changes to
-  how we keep track of them. So now we have a new page on the webiste that
+  how we keep track of them. So now we have a new page on the website that
   lists all of them, all of the time.
 - **[About](/about)** - An about page - we can keep a list
   of social media we're on as well as just some general information about
@@ -48,7 +48,7 @@ features. So I got to learn a few new skills and can now comfortably use
 Jekyll!
 
 *(Disclaimer: Jekyll is awesome, and you should use it for everything on your
-webiste. All of the rest of this post is me going on about why Jekyll is
+website. All of the rest of this post is me going on about why Jekyll is
 great.)*
 
 ### Data files
