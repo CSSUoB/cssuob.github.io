@@ -6,7 +6,7 @@ header-image: /assets/images/green-heart.jpg
 ---
 
 Congratulations on your place to study at the University of Birmingham - we
-look foward to seeing you all in September!
+look forward to seeing you all in September!
 
 # What is CSS?
 
@@ -58,7 +58,7 @@ software for certain challenges given by companies, which may win them
 awesome prizes! They are a great way to meet new people, talk with companies
 of all sizes, including the likes of IBM, Google and others, and learn new
 things while developing your project. Each year we encourage our members to
-come to hacktahons, some of them being organised by us. Two of the most
+come to hackathons, some of them being organised by us. Two of the most
 important ones are the Google Hash Code, which we organise each year in our
 campus, and HackTheMidlands (visit [hackthemidlands.com])
 
