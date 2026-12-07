@@ -20,15 +20,15 @@ As you may expect, a CV is a document which comes in useful, not just when apply
 
 ## What goes on a CV?
 
-For a job in the tech industry a CV should naturally focus on your technical skills and abilities. It should list your strengths in areas such as programming and technical theory. You can list programmig languages such as Java and Python; tools like Git; or whole systems like Kubernetes or Active Directory. Professional qualifications are also perfect examples of demonstrating your capabilities.
+For a job in the tech industry a CV should naturally focus on your technical skills and abilities. It should list your strengths in areas such as programming and technical theory. You can list programming languages such as Java and Python; tools like Git; or whole systems like Kubernetes or Active Directory. Professional qualifications are also perfect examples of demonstrating your capabilities.
 
 CVs are all about the evidence you can provide. Any projects you have participated in are perfect examples to show a recruiter that you have the required skills and experience to do a job. You can list anything from personal side-projects you are passionate about, to the Team Project module. Even hackathon projects could show off your skills.
 
-Tailoring your CV is also a very important aspect to being noticed by a recruiter. Ideally, you should tailor your CV for each individual role you apply for. It may seem over the top, but it ensures the best chances that you don't get thrown into the reject pile straigt away. Recruiters often have hundreds, if not thousands, of CVs to read through before inviting you to an interview. Someone may only spend a few seconds on your CV, so you really want to draw their attention.
+Tailoring your CV is also a very important aspect to being noticed by a recruiter. Ideally, you should tailor your CV for each individual role you apply for. It may seem over the top, but it ensures the best chances that you don't get thrown into the reject pile straight away. Recruiters often have hundreds, if not thousands, of CVs to read through before inviting you to an interview. Someone may only spend a few seconds on your CV, so you really want to draw their attention.
 
-When an employer posts a job listing, they often specify what type of person or skills they are looking for. Most companies have a wealth of information available online about what type of company they are, or what type of people they employ. There is no excuse to not make those vital seconds count by inclusing information that is relevant to the role you want.
+When an employer posts a job listing, they often specify what type of person or skills they are looking for. Most companies have a wealth of information available online about what type of company they are, or what type of people they employ. There is no excuse to not make those vital seconds count by including information that is relevant to the role you want.
 
-The words you use are also very important. The tone of your CV must be persuasive and postive for the reader. Words such as 'but' can sound negative and contradictory. You should also adopt an active tone, since it shows that you're _actively_ engaged in the activities you talk about. You should also avoid overly technical jargon and acronyms that the person reading may not understand. Even abbreviations of module names (e.g. "06-30175 DSA") you may use day-to-day may not be relevant for the recruiter. Stick simply using "Data Structures and Algorithms".
+The words you use are also very important. The tone of your CV must be persuasive and positive for the reader. Words such as 'but' can sound negative and contradictory. You should also adopt an active tone, since it shows that you're _actively_ engaged in the activities you talk about. You should also avoid overly technical jargon and acronyms that the person reading may not understand. Even abbreviations of module names (e.g. "06-30175 DSA") you may use day-to-day may not be relevant for the recruiter. Stick simply using "Data Structures and Algorithms".
 
 ## What makes a bad CV?
 
@@ -62,7 +62,7 @@ Some of the points made included:
 
 ## Adding to your CV
 
-At an earlier stage of your career, many recruiters may not expect you to have much industry expereince, if any at all. This is why it's so important to work on projects which you can show off to prove that you have the right skills for the job.
+At an earlier stage of your career, many recruiters may not expect you to have much industry experience, if any at all. This is why it's so important to work on projects which you can show off to prove that you have the right skills for the job.
 
 Competitions and hackathons are creative marathons where you have a set time period to invent and create a project. They are often run by companies who are looking for individuals to recruit. Student hackathons are also a great opportunity to create projects, where you have more freedom to make anything you want. Organisations like MLH (Major League Hacking) partner with and support many hackathons like this around the world, and you can find a list of upcoming events on the [MLH website](https://mlh.io/seasons/2021/events).
 

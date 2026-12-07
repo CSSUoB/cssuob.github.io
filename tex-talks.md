@@ -12,7 +12,7 @@ schedule:
   #   description: Description
 
   - time: "16:30"
-    speaker: Iran Mansuori
+    speaker: Iran Mansouri
     title: What does culture mean for robots?
     description: >
       The vast majority of approaches to introducing cultural factors 
@@ -46,7 +46,7 @@ schedule:
       team actually does day-to-day, including preparing and supporting 
       organisations to respond to crises like ransomware.
 
-      We will look look at the ways in which we simulate crises and tailor 
+      We will look at the ways in which we simulate crises and tailor 
       them to suit the organisation’s priorities and pain points; how different
       crises impact an organisation's operations, reputation, and financial
       stability; how we can help them during a real-life incident; and
@@ -76,7 +76,7 @@ schedule:
         Martin will give an overview of his research revolving around robotic 
         grasping and manipulation. First, he will take on an industrial robotics 
         point of view, where we usually can exploit the availability of 3d models 
-        of the objects we aim to manipulate, but often require high accurancy to 
+        of the objects we aim to manipulate, but often require high accuracy to 
         allow e.g. assembly operations. Second, he will consider robots in less 
         structured environments, like households, where unknown objects need to be
         grasped. The main challenges here are the generalisation to various 
@@ -100,7 +100,7 @@ schedule:
       engineering, where nothing can be trusted, and drones, graphing 
       calculators, broken crypto, broken people, and angry Markov chains are 
       your only friends. We’ll discuss why all security will fail, how your 
-      lightbulbs are plotting to kill you, how processors lie to you about 
+      lightbulbs are plotting to kill you, how processors lie to you about how 
       powerful they actually are, and why in the future your Fridge will be 
       held hostage by the Albanian Mafia.
     image: [images/jon-kingsley.avif]
@@ -143,8 +143,8 @@ Make sure to register for a **FREE** ticket: [cssbham.com/tex-talks-tickets](/te
 <div class="section-box" markdown="1">
 ## Need a ticket?
 
-* Make sure register for a [free ticket](/tex-talks-tickets), so we can keep track of numbers! ✨
-* This events starts at 4pm and is expected to last no more than 4 hours.
+* Make sure to register for a [free ticket](/tex-talks-tickets), so we can keep track of numbers! ✨
+* This event starts at 4pm and is expected to last no more than 4 hours.
 * The talks will be held in the Aston Webb Building, lecture theatre WG5.
 * Food and drinks will be provided! 🍕
 
