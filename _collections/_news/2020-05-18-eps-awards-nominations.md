@@ -60,7 +60,7 @@ We appreciate that each member of our society may not know everything that has h
 | Halloween Pub Quiz | 29 Oct 2019 | |
 | Hack Quarantine | 23 Mar - Apr 12 2020 | Global, virtual hackathon spread over 3 weeks to help build solutions to the problems surrounding COVID-19.<br>3500+ people taking part from 6 different continents.<br>70+ workshops and talks delivered on the live stream.<br>250 projects submitted. 6000 people watching the awards ceremony on Twitch (featured on the Twitch home page).<br>Donated remaining funds to the WHO Fund |
 | Justin Chadwell for DSC Workshops | 2019-20 | New series of workshops with new partner DSC - establishing a new Club at UoB.<br>[Read more about DSC here](https://cssbham.com/clubs). |
-| Jacob Wilson for Mapathon | 30 Oct 2019 | Independently organised a Missing Maps charity event witin a month of starting at University, mapping almost 700 buildings.<br>[Read what Jacob had to say about his event](https://www.facebook.com/photo.php?fbid=145981043440053&set=gm.2483640361873530&type=3&theater&ifg=1). |
+| Jacob Wilson for Mapathon | 30 Oct 2019 | Independently organised a Missing Maps charity event within a month of starting at University, mapping almost 700 buildings.<br>[Read what Jacob had to say about his event](https://www.facebook.com/photo.php?fbid=145981043440053&set=gm.2483640361873530&type=3&theater&ifg=1). |
 
 ### Volunteer of the Year
 
@@ -109,7 +109,7 @@ We appreciate that each member of our society may not know everything that has h
 | :----- | :---- |
 | CSS | Worked with and gained sponsorships for the society and events from IBM, Developer Student Clubs, the University, Kainos and others. |
 | Justin Chadwell | Established a local Google Developer Student Club - ran various workshops throughout the year.<br>Local Hack Day organiser and workshop deliverer.<br>Gained sponsorship for CSS from Netcompany. |
-| Killu-Smilla Palk | Connection to Kainos gave us sponsortship for the CSS Ball this year |
+| Killu-Smilla Palk | Connection to Kainos gave us sponsorship for the CSS Ball this year |
 | Tom Goodman | Raised over £120,000 over the last 4 years for local events and initiatives, including CSS.<br>Works with industrial bodies like the BCS, Silicon Canal, etc., and recently joined the board of Brum.AI<br>Finalist for the Future Faces Award at the Greater Birmingham Chamber of Commerce, and won “Rising Star in Tech” (in the West Midlands) at the Silicon Canal Awards. |
 
 ### EPS Community Award
@@ -130,8 +130,8 @@ We appreciate that each member of our society may not know everything that has h
 | Likkan Chung | Publicity Rep for the Society.<br>Worked hard publicise events and write regular newsletters for the Society Website.<br>Ensuring drinks, snacks and refreshments are set up and provided at Society events throughout the year.<br>Helped to redevelop CSS' public brand: redeveloping the website and social media platforms.<br>Outreach with Computer Science Applicants during Offer Holder Visit Day, talking about societies and live as a student at University.<br>HackTheMidlands Organiser |
 | Cristian Calauz | President of the Society |
 | Tianhao Li | PGT Rep of the Society |
-| Lauren Alie | Special Events Rep for the Soceity |
-| Keerthi Rachamallu | DIE Rep for the Society.<br>Organised CSS' first ever multicultiral event series.<br>Engaged significantly with the first years to make them feel welcome in CSS. |
+| Lauren Alie | Special Events Rep for the Society |
+| Keerthi Rachamallu | DIE Rep for the Society.<br>Organised CSS' first ever multicultural event series.<br>Engaged significantly with the first years to make them feel welcome in CSS. |
 
 See below in the Role Model list for more suggestions, many of them apply here too.
 

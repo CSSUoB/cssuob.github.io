@@ -36,11 +36,11 @@ for everyone to have a go at. And the scores were incredibly high! We were extre
 knowledge we saw! Although, to whoever thought that I, the Scrum Master, was Donald Duck... I'm not upset, 
 just disappointed. I joke, of course; I was actually surprised how many of you remembered me! It's been a pleasure 
 so far to have so many people recognise me and wave, say hi, or come for a chat; if you do see me around the CS 
-buidling, where I'm always working on my Ph.D., feel free to say hi and have a chat! The more excuses to not do work, 
+building, where I'm always working on my Ph.D., feel free to say hi and have a chat! The more excuses to not do work, 
 the better! Anyway, a final congratulations again to Team 0, who won the quiz, getting them CSS branded rubber ducks!
 
 Going into week 1, we ran our annual CS Societies Night, which was your chance to meet many Computer-related 
-societies and learn about what they do. A massive thank you to the fantatsic societies who attended:
+societies and learn about what they do. A massive thank you to the fantastic societies who attended:
 
 - [oSTEM](https://www.guildofstudents.com/organisation/ostem/)
 - [WiSE](https://linktr.ee/wise_uob)
@@ -178,7 +178,7 @@ society, I can't thank you enough for being here, participating in CSS, and havi
 
 Also, I want to extend my thanks massively to my brilliant committee; without them, Fresher's simply would not be possible, 
 and the future events would be pretty lackluster! So, committee, whether you've done admin work, ran events, planned events, 
-worked behind the scenes, chatted to students on stands and at events, liased with the school, the uni, or the sponsors, or 
+worked behind the scenes, chatted to students on stands and at events, liaised with the school, the uni, or the sponsors, or 
 something else, thank you so much! I see that this committee are extremely dedicated, hard-working people who just want the 
 best for CSS and our members, and that fills me with lots of hope for the coming academic year!
 
