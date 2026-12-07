@@ -8,7 +8,7 @@ to quantum computing. We covered the basics of quantum computing, some of its ap
 programming a quantum computer. 🤯
 
 Then, IBM gave us a tour of their quantum computing SDK, [Qiskit](https://qiskit.org/), and we got to play around 
-with builing our own quantum circuits and running them! ⚛️  
+with building our own quantum circuits and running them! ⚛️  
 
 The slides from Miriam's talk are available on
 [their personal webpage](https://www.cs.bham.ac.uk/~backensm/intro_to_QC_2022.pdf).
