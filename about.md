@@ -143,7 +143,7 @@ Below are links to both our current Constitution and all previous meeting agenda
     </a>
 </div>
 
-## Contact Us 📧
+## Contact Us 📧 {#contact-us}
 
 [css@guild.bham.ac.uk](mailto:css@guild.bham.ac.uk)
 
