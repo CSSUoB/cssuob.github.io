@@ -2,13 +2,13 @@
   "devDependencies": {
     "@cspell/dict-en-gb": "^5.0.38",
     "@eslint/js": "^10.0.1",
-    "cspell": "^10.6.0",
+    "cspell": "^10.7.0",
     "eslint": "^10.16.0",
     "eslint-plugin-html": "^8.2.1",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "markdownlint": "^0.42.2",
     "markdownlint-cli": "^0.50.1",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "scripts": {
     "lint": "npm run lint:js && npm run lint:md",
