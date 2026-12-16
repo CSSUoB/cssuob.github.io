@@ -5,9 +5,6 @@
 # EPS Link
 /eps https://www.birmingham.ac.uk/university/colleges/eps/eps-community/students/societies/css.aspx
 
-# Sponsorship Proposal
-/sponsor /assets/sponsorship/CSS_Sponsorship_Proposal.pdf
-
 # Society Constitution
 /constitution /assets/constitution.pdf
 
@@ -31,7 +28,6 @@
 /github https://github.com/CSSUoB/
 /gh /github
 /texbot https://github.com/CSSUoB/TeX-Bot-Py-V2
-/tex /texbot
 /whatsapp https://chat.whatsapp.com/HA2wW0rxk9lH7DmNDXrsBB
 /wa /whatsapp
 
@@ -64,9 +60,9 @@
 /soon /calendar
 
 # AGMs
-/agm/2022/agenda /assets/meetings/2023/05/04_agm.pdf
-/agm/2023/agenda /assets/meetings/2023/05/10_agm.pdf
-/agm/2024/agenda /assets/meetings/2024/03/20_agm.pdf
+/agm/2022/agenda /assets/meetings/2022/05/04_agm/agenda.pdf
+/agm/2023/agenda /assets/meetings/2023/05/10_agm/agenda.pdf
+/agm/2024/agenda /assets/meetings/2024/03/20_agm/agenda.pdf
 
 # EGMs
 /egm/agenda /assets/meetings/2025/10/22_egm/agenda.pdf
@@ -119,3 +115,6 @@
 /scavenger-hunt /events
 /bgn-dietary-form /events
 /escape /events
+/awards /events
+/board-games /events
+/tex-talks-tickets /events
