@@ -1,6 +1,7 @@
 ---
 layout: textpage
 title: Membership
+description: What you get with a CSS membership, how to buy one, and the difference between standard and external members.
 styles:
 - /css/about.css
 ---
