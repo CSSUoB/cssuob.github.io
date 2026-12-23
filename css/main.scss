@@ -1,17 +1,14 @@
 ---
 ---
 
+@use "variables" as *;
+
 @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,500;0,700;1,100&family=Roboto&display=swap");
 
 @font-face {
   font-family: "Inconsolata";
   src: url(/fonts/Inconsolata-Regular.ttf) format("truetype");
 }
-
-$CSS-Blue: #2f3c63;
-$CSS-Mid-Blue: #101939;
-$CSS-Deep-Blue: #0a0f1e;
-$TeX-Purple: #9d68dc;
 
 body {
   width: 100%;
@@ -28,7 +25,7 @@ body {
   padding: 2px 20px;
   font-size: 18px;
   margin-bottom: 20px;
-  background-color: #9d68dc;
+  background-color: $TeX-Purple;
 
   * {
     color: white;
@@ -248,6 +245,35 @@ main {
       display: block;
       width: 100%;
       text-align: center;
+    }
+  }
+}
+
+.post,
+.text-container {
+  table {
+    border-collapse: collapse;
+
+    td,
+    th {
+      border: 1px solid black;
+      padding: 0.4em;
+    }
+
+    thead {
+      tr {
+        background-color: rgba(0, 0, 0, 0.1);
+        border-bottom: 2px solid black;
+      }
+    }
+
+    tbody {
+      tr:nth-child(even) {
+        background-color: rgba(0, 0, 0, 0.1);
+      }
+      tr:nth-child(odd) {
+        background-color: rgba(0, 0, 0, 0.05);
+      }
     }
   }
 }
@@ -503,5 +529,5 @@ header .mobile-menu .nav.freshers-nav > a {
 }
 
 hr {
-  color: #9d68dc;
+  color: $TeX-Purple;
 }

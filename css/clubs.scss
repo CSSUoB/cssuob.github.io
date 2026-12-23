@@ -1,6 +1,8 @@
 ---
 ---
 
+@use "variables" as *;
+
 .dsc-logo {
   display: block;
 
@@ -51,7 +53,7 @@
     }
 
     a {
-      color: #9d68dc;
+      color: $TeX-Purple;
     }
   }
 

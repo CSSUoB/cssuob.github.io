@@ -1,6 +1,8 @@
 ---
 ---
 
+@use "variables" as *;
+
 $preview-height: 150px;
 
 .post-preview {
@@ -63,7 +65,7 @@ $preview-height: 150px;
   }
 
   a {
-    color: #9d68dc;
+    color: $TeX-Purple;
   }
 
   .post-title,
@@ -75,36 +77,6 @@ $preview-height: 150px;
   .post-image {
     width: 100%;
     height: auto;
-  }
-
-  /*
-   * TODO: this would be nice to have as part of main.scss so that tables can
-   * appear in textpages as well.
-   */
-  table {
-    border-collapse: collapse;
-
-    td,
-    th {
-      border: 1px solid black;
-      padding: 0.4em;
-    }
-
-    thead {
-      tr {
-        background-color: rgba(0, 0, 0, 0.1);
-        border-bottom: 2px solid black;
-      }
-    }
-
-    tbody {
-      tr:nth-child(even) {
-        background-color: rgba(0, 0, 0, 0.1);
-      }
-      tr:nth-child(odd) {
-        background-color: rgba(0, 0, 0, 0.05);
-      }
-    }
   }
 
   .post-quote {

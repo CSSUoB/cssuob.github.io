@@ -1,10 +1,7 @@
 ---
 ---
 
-$CSS-Blue: #2f3c63;
-$CSS-Mid-Blue: #101939;
-$CSS-Deep-Blue: #0a0f1e;
-$TeX-Purple: #9d68dc;
+@use "variables" as *;
 
 .calendar-controls {
   margin-left: auto;
