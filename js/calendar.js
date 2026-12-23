@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let calendarElement = document.getElementById("css-calendar");
   let switchElement = document.getElementById("css-calendar-switch");
 
-  state = window.innerWidth < TOGGLE_SIZE ? STATE_LIST : STATE_GRID;
+  state = window.innerWidth <= TOGGLE_SIZE ? STATE_LIST : STATE_GRID;
   let fixed = false;
 
   calendar = new FullCalendar.Calendar(calendarElement, {
@@ -81,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   window.addEventListener("resize", () => {
     // the switch button is hidden on narrow screens, so always use the list view there
-    if (window.innerWidth < TOGGLE_SIZE) {
+    if (window.innerWidth <= TOGGLE_SIZE) {
       refreshCalendar(STATE_LIST);
     } else if (!fixed) {
       refreshCalendar(STATE_GRID);
