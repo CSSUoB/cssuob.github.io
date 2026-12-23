@@ -23,6 +23,13 @@ html {
     font-family: $font-secondary;
     text-decoration: none;
   }
+
+  // main.css makes links in paragraphs and lists purple, which is hard to read
+  // on the ball background, so make them gold here too
+  main p a,
+  main li a {
+    color: $secondary-highlight;
+  }
 }
 
 header {

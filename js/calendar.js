@@ -80,12 +80,11 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   window.addEventListener("resize", () => {
-    if (!fixed) {
-      if (window.innerWidth < TOGGLE_SIZE) {
-        refreshCalendar(STATE_LIST);
-      } else {
-        refreshCalendar(STATE_GRID);
-      }
+    // the switch button is hidden on narrow screens, so always use the list view there
+    if (window.innerWidth < TOGGLE_SIZE) {
+      refreshCalendar(STATE_LIST);
+    } else if (!fixed) {
+      refreshCalendar(STATE_GRID);
     }
   });
 
