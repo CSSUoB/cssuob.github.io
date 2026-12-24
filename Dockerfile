@@ -18,4 +18,4 @@ COPY --from=build-step /usr/src/app/_site /
 
 FROM base AS server
 EXPOSE 4000
-CMD bundle exec jekyll serve --host 0.0.0.0 --port 4000 --destination /tmp/_site
+CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--port", "4000", "--destination", "/tmp/_site"]
