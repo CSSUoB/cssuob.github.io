@@ -1,6 +1,7 @@
 ---
 layout: textpage
 title: About
+description: The award-winning Computer Science Society (CSS) at the University of Birmingham, run by students for students. Find out how to get involved.
 styles:
 - /css/sponsors.css
 - /css/about.css
