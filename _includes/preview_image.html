@@ -1,0 +1,5 @@
+{% comment %} Image for link previews. If a page sets `image`, jekyll-seo-tag adds the tag instead. {% endcomment %}
+{% unless page.image %}
+{% assign preview_image = page.thumbnail | default: page.header-image | default: '/assets/logo.png' %}
+<meta property="og:image" content="{{ preview_image | absolute_url }}">
+{% endunless %}
