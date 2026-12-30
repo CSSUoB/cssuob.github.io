@@ -1,6 +1,8 @@
 ---
 ---
 
+@use "variables" as *;
+
 .chart-container {
   position: relative;
   padding-bottom: 56.25%;
@@ -242,7 +244,7 @@ h4 {
 }
 
 .sponsors-proposal {
-  background-color: #4a9efe; //TeX Detail Shadow
+  background-color: $TeX-Detail-Shadow;
 }
 
 .constitution-buttons {
@@ -282,11 +284,11 @@ h4 {
 }
 
 .constitution {
-  background-color: #793fd8; //TeX Shadow
+  background-color: $TeX-Shadow;
 }
 
 .agendas {
-  background-color: #3b37b6; //TeX Blue
+  background-color: $TeX-Blue;
 }
 
 .emoji-bullet {

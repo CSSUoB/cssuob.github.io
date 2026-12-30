@@ -1,6 +1,8 @@
 ---
 ---
 
+@use "variables" as *;
+
 @import url("https://fonts.googleapis.com/css2?family=Gentium+Book+Basic:wght@700&family=Ovo&display=swap");
 @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css");
 
@@ -40,7 +42,7 @@
 .calendar-callout {
   max-width: 100%;
   border-radius: 10px;
-  background-color: #9d68dc;
+  background-color: $TeX-Purple;
   padding: 5px 15px;
 
   a {
@@ -79,7 +81,7 @@
     padding-right: 15px;
 
     a {
-      color: #9d68dc;
+      color: $TeX-Purple;
     }
   }
 
@@ -106,8 +108,8 @@
       margin-top: -1rem;
       background: repeating-linear-gradient(
         -45deg,
-        #2f3c63,
-        #2f3c63 100px,
+        $CSS-Blue,
+        $CSS-Blue 100px,
         #0ce3ac 100px,
         #0ce3ac 200px
       );

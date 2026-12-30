@@ -1,6 +1,8 @@
 ---
 ---
 
+@use "variables" as *;
+
 .responsive-video {
   width: 100%;
   height: auto;
@@ -21,7 +23,7 @@
 button.email-button {
   border-radius: 20px;
   border-width: 0;
-  background-color: #9d68dc;
+  background-color: $TeX-Purple;
   padding: 15px;
   font-size: 20px;
   color: white;

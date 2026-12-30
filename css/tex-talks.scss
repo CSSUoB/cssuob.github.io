@@ -1,8 +1,7 @@
 ---
 ---
 
-$CSS-Blue: #2f3c63;
-$TeX-Shadow: #793fd8;
+@use "variables" as *;
 
 h1,
 h2,
@@ -63,7 +62,6 @@ body {
       display: flex;
       margin-right: 10px;
       flex-direction: row;
-      // max-width: 150px;
     }
     .slot-image {
       min-height: 150px;
@@ -86,9 +84,6 @@ body {
       line-height: 150%;
       text-align: justify;
       vertical-align: middle;
-      // display: flex;
-      // align-items: center;
-      // margin-left: 70px;
     }
   }
 }
