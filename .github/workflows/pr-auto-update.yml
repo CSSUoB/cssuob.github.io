@@ -24,10 +24,11 @@ jobs:
           private-key: ${{ secrets.PR_AUTO_UPDATE_PRIVATE_KEY }}
 
       - name: Update PRs labelled sync
-        uses: CSSUoB/pr-auto-updater@v6.0.1
+        uses: CSSUoB/pr-auto-updater@v7.0.0
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
           PR_FILTER: labelled
           PR_LABELS: sync
+          MERGE_MSG: "Merge main [dependabot skip]"
           MERGE_CONFLICT_ACTION: label
           MERGE_CONFLICT_LABEL: conflict
