@@ -29,5 +29,6 @@ jobs:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
           PR_FILTER: labelled
           PR_LABELS: sync
+          MERGE_MSG: "Merge main [dependabot skip]"
           MERGE_CONFLICT_ACTION: label
           MERGE_CONFLICT_LABEL: conflict
