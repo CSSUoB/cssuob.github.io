@@ -73,26 +73,26 @@ You can also find links to all of our other various social media accounts:
 
 <div class="social-buttons">
     <a href="/ig" class="social-link insta">
-        <h4><i class="fab fa-instagram"></i> Instagram</h4>
+        <span><i class="fab fa-instagram"></i> Instagram</span>
     </a>
 
     <a href="/fb" class="social-link facebook">
-        <h4><i class="fab fa-facebook"></i> Facebook</h4>
+        <span><i class="fab fa-facebook"></i> Facebook</span>
     </a>
 
     <a href="/in" class="social-link linkedin">
-        <h4><i class="fab fa-linkedin"></i> LinkedIn</h4>
+        <span><i class="fab fa-linkedin"></i> LinkedIn</span>
     </a>
 
     <a href="/wa" class="social-link whatsapp">
-        <h4><i class="fab fa-whatsapp"></i> WhatsApp</h4>
+        <span><i class="fab fa-whatsapp"></i> WhatsApp</span>
     </a>
 
     <a href="/yt" class="social-link youtube">
-        <h4><i class="fab fa-youtube"></i> YouTube</h4>
+        <span><i class="fab fa-youtube"></i> YouTube</span>
     </a>
     <a href="/gh" class="social-link github">
-        <h4><i class="fab fa-github"></i> GitHub</h4>
+        <span><i class="fab fa-github"></i> GitHub</span>
     </a>
 </div>
 
@@ -124,7 +124,7 @@ If you or your company is interested in sponsoring CSS, please take a look at ou
 
 <div class="sponsors-buttons">
     <a href="/sponsor" class="sponsors-link sponsors-proposal">
-        <h4>Sponsor us</h4>
+        <span>Sponsor us</span>
     </a>
 </div>
 
@@ -137,10 +137,10 @@ Below are links to both our current Constitution and all previous meeting agenda
 
 <div class="constitution-buttons">
     <a href="/constitution" class="constitution-link constitution">
-        <h4>Constitution</h4>
+        <span>Constitution</span>
     </a>
     <a href="/meetings" class="constitution-link agendas">
-        <h4>Meetings</h4>
+        <span>Meetings</span>
     </a>
 </div>
 
