@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@cspell/dict-en-gb": "^5.0.38",
+    "@cspell/dict-en-gb": "^5.0.41",
     "@eslint/js": "^10.0.1",
     "cspell": "^10.7.0",
     "eslint": "^10.17.0",
