@@ -12,6 +12,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    allow:
+      - dependency-type: "all"
     groups:
       bundler:
         patterns: ["*"]
